@@ -3,4 +3,4 @@ Node.js Core Collaborator ([Pull requests](https://github.com/nodejs/node/pulls?
 
 I'm curious about HTTP internals and enjoy making developers' lives easier through better build systems, CI, and tooling.
 
-[Personal website](https://inoway46.pages.dev/)
+[Personal site](https://inoway46.pages.dev/)
